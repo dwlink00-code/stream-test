@@ -1,0 +1,17 @@
+{
+  "name": "csharp",
+  "version": "1.0.0",
+  "description": "Tiny streaming Node.js server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "tunnel": "lt --port 3001",
+    "test": "echo \"No tests configured\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "localtunnel": "^2.0.2"
+  }
+}
